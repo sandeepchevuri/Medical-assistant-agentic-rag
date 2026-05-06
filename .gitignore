@@ -1,0 +1,10 @@
+.env
+venv/
+chroma_db/
+_pycache_/
+*.pyc
+.DS_Store
+data/
+*.zip
+test_chroma.py
+quick_search.py
